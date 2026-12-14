@@ -15,3 +15,5 @@ spec:
       - name: discovery
         env:
         - name: ENABLE_DEBUG_ON_HTTP
+        - name: PILOT_ENABLE_GATEWAY_API
+          value: "false"
