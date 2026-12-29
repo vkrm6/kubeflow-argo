@@ -19,6 +19,8 @@ spec:
       - args:
         - server
         - /data
+        - --console-address
+        - ":9001"          
         env:
         - name: MINIO_ACCESS_KEY
           valueFrom:
@@ -34,6 +36,7 @@ spec:
         name: minio
         ports:
         - containerPort: 9000
+        - containerPort: 9001
         volumeMounts:
         - mountPath: /data
           name: data
